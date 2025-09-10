@@ -1,0 +1,1248 @@
+|main
+KEY[0] => ~NO_FANOUT~
+KEY[1] => ~NO_FANOUT~
+KEY[2] => RegisterBank:RB_instance.Reset
+KEY[2] => ControlUnit:UC_instancia.reset
+KEY[2] => Registrador4bits:reg_b_in.reset
+KEY[2] => Registrador4bits:reg_a_in.reset
+KEY[2] => Registrador4bits:reg_g_in.reset
+KEY[3] => ControlUnit:UC_instancia.En
+SW[0] => ~NO_FANOUT~
+SW[1] => ~NO_FANOUT~
+SW[2] => ~NO_FANOUT~
+SW[3] => ~NO_FANOUT~
+SW[4] => ~NO_FANOUT~
+SW[5] => ~NO_FANOUT~
+SW[6] => buffer_tri:out_data.entrada[0]
+SW[6] => Display:disp4.DData[0]
+SW[7] => buffer_tri:out_data.entrada[1]
+SW[7] => Display:disp4.DData[1]
+SW[8] => buffer_tri:out_data.entrada[2]
+SW[8] => Display:disp4.DData[2]
+SW[9] => buffer_tri:out_data.entrada[3]
+SW[9] => Display:disp4.DData[3]
+SW[10] => RegisterBank:RB_instance.RegDest[0]
+SW[10] => LEDR[10].DATAIN
+SW[11] => RegisterBank:RB_instance.RegDest[1]
+SW[11] => LEDR[11].DATAIN
+SW[12] => RegisterBank:RB_instance.RegSrc[0]
+SW[12] => LEDR[12].DATAIN
+SW[13] => RegisterBank:RB_instance.RegSrc[1]
+SW[13] => LEDR[13].DATAIN
+SW[14] => ControlUnit:UC_instancia.opcode[0]
+SW[14] => ULA:ULA_instancia.opcode[0]
+SW[14] => Display:disp6.DData[0]
+SW[14] => LEDR[14].DATAIN
+SW[15] => ControlUnit:UC_instancia.opcode[1]
+SW[15] => ULA:ULA_instancia.opcode[1]
+SW[15] => Display:disp6.DData[1]
+SW[15] => LEDR[15].DATAIN
+SW[16] => ControlUnit:UC_instancia.opcode[2]
+SW[16] => ULA:ULA_instancia.opcode[2]
+SW[16] => Display:disp6.DData[2]
+SW[16] => LEDR[16].DATAIN
+SW[17] => ControlUnit:UC_instancia.opcode[3]
+SW[17] => ULA:ULA_instancia.opcode[3]
+SW[17] => Display:disp6.DData[3]
+SW[17] => LEDR[17].DATAIN
+LEDR[0] << <GND>
+LEDR[1] << <GND>
+LEDR[2] << <GND>
+LEDR[3] << <GND>
+LEDR[4] << <GND>
+LEDR[5] << <GND>
+LEDR[6] << <GND>
+LEDR[7] << <GND>
+LEDR[8] << <GND>
+LEDR[9] << <GND>
+LEDR[10] << SW[10].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[11] << SW[11].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[12] << SW[12].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[13] << SW[13].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[14] << SW[14].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[15] << SW[15].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[16] << SW[16].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[17] << SW[17].DB_MAX_OUTPUT_PORT_TYPE
+LEDG[0] << ULA:ULA_instancia.cout
+LEDG[1] << ULA:ULA_instancia.lst
+LEDG[2] << ULA:ULA_instancia.zero
+LEDG[3] << ULA:ULA_instancia.equ
+LEDG[4] << ULA:ULA_instancia.grt
+LEDG[5] << ULA:ULA_instancia.overflow
+LEDG[6] << ControlUnit:UC_instancia.Done
+LEDG[7] << <GND>
+HEX0[6] << RegisterBank:RB_instance.DispR1[6]
+HEX0[5] << RegisterBank:RB_instance.DispR1[5]
+HEX0[4] << RegisterBank:RB_instance.DispR1[4]
+HEX0[3] << RegisterBank:RB_instance.DispR1[3]
+HEX0[2] << RegisterBank:RB_instance.DispR1[2]
+HEX0[1] << RegisterBank:RB_instance.DispR1[1]
+HEX0[0] << RegisterBank:RB_instance.DispR1[0]
+HEX1[6] << RegisterBank:RB_instance.DispR2[6]
+HEX1[5] << RegisterBank:RB_instance.DispR2[5]
+HEX1[4] << RegisterBank:RB_instance.DispR2[4]
+HEX1[3] << RegisterBank:RB_instance.DispR2[3]
+HEX1[2] << RegisterBank:RB_instance.DispR2[2]
+HEX1[1] << RegisterBank:RB_instance.DispR2[1]
+HEX1[0] << RegisterBank:RB_instance.DispR2[0]
+HEX2[6] << RegisterBank:RB_instance.DispR3[6]
+HEX2[5] << RegisterBank:RB_instance.DispR3[5]
+HEX2[4] << RegisterBank:RB_instance.DispR3[4]
+HEX2[3] << RegisterBank:RB_instance.DispR3[3]
+HEX2[2] << RegisterBank:RB_instance.DispR3[2]
+HEX2[1] << RegisterBank:RB_instance.DispR3[1]
+HEX2[0] << RegisterBank:RB_instance.DispR3[0]
+HEX3[6] << Display:disp3.DHEX[0]
+HEX3[5] << Display:disp3.DHEX[1]
+HEX3[4] << Display:disp3.DHEX[2]
+HEX3[3] << Display:disp3.DHEX[3]
+HEX3[2] << Display:disp3.DHEX[4]
+HEX3[1] << Display:disp3.DHEX[5]
+HEX3[0] << Display:disp3.DHEX[6]
+HEX4[6] << Display:disp4.DHEX[0]
+HEX4[5] << Display:disp4.DHEX[1]
+HEX4[4] << Display:disp4.DHEX[2]
+HEX4[3] << Display:disp4.DHEX[3]
+HEX4[2] << Display:disp4.DHEX[4]
+HEX4[1] << Display:disp4.DHEX[5]
+HEX4[0] << Display:disp4.DHEX[6]
+HEX5[6] << Display:disp5.DHEX[0]
+HEX5[5] << Display:disp5.DHEX[1]
+HEX5[4] << Display:disp5.DHEX[2]
+HEX5[3] << Display:disp5.DHEX[3]
+HEX5[2] << Display:disp5.DHEX[4]
+HEX5[1] << Display:disp5.DHEX[5]
+HEX5[0] << Display:disp5.DHEX[6]
+HEX6[6] << Display:disp6.DHEX[0]
+HEX6[5] << Display:disp6.DHEX[1]
+HEX6[4] << Display:disp6.DHEX[2]
+HEX6[3] << Display:disp6.DHEX[3]
+HEX6[2] << Display:disp6.DHEX[4]
+HEX6[1] << Display:disp6.DHEX[5]
+HEX6[0] << Display:disp6.DHEX[6]
+HEX7[6] << Display:disp7.DHEX[0]
+HEX7[5] << Display:disp7.DHEX[1]
+HEX7[4] << Display:disp7.DHEX[2]
+HEX7[3] << Display:disp7.DHEX[3]
+HEX7[2] << Display:disp7.DHEX[4]
+HEX7[1] << Display:disp7.DHEX[5]
+HEX7[0] << Display:disp7.DHEX[6]
+CLOCK_50 => clock.CLK
+CLOCK_50 => clockticks[0].CLK
+CLOCK_50 => clockticks[1].CLK
+CLOCK_50 => clockticks[2].CLK
+CLOCK_50 => clockticks[3].CLK
+CLOCK_50 => clockticks[4].CLK
+CLOCK_50 => clockticks[5].CLK
+CLOCK_50 => clockticks[6].CLK
+CLOCK_50 => clockticks[7].CLK
+CLOCK_50 => clockticks[8].CLK
+CLOCK_50 => clockticks[9].CLK
+CLOCK_50 => clockticks[10].CLK
+CLOCK_50 => clockticks[11].CLK
+CLOCK_50 => clockticks[12].CLK
+CLOCK_50 => clockticks[13].CLK
+CLOCK_50 => clockticks[14].CLK
+CLOCK_50 => clockticks[15].CLK
+
+
+|main|RegisterBank:RB_instance
+Clock => Registrador4bits:reg_r1_in.CLOCK_50
+Clock => Registrador4bits:reg_r2_in.CLOCK_50
+Clock => Registrador4bits:reg_r3_in.CLOCK_50
+Reset => Registrador4bits:reg_r1_in.reset
+Reset => Registrador4bits:reg_r2_in.reset
+Reset => Registrador4bits:reg_r3_in.reset
+RegSrc[0] => RegDecoder:decode_rs.RegWord[0]
+RegSrc[1] => RegDecoder:decode_rs.RegWord[1]
+RegDest[0] => RegDecoder:decode_rd.RegWord[0]
+RegDest[1] => RegDecoder:decode_rd.RegWord[1]
+WriteData[0] => Registrador4bits:reg_r1_in.D[0]
+WriteData[0] => Registrador4bits:reg_r2_in.D[0]
+WriteData[0] => Registrador4bits:reg_r3_in.D[0]
+WriteData[1] => Registrador4bits:reg_r1_in.D[1]
+WriteData[1] => Registrador4bits:reg_r2_in.D[1]
+WriteData[1] => Registrador4bits:reg_r3_in.D[1]
+WriteData[2] => Registrador4bits:reg_r1_in.D[2]
+WriteData[2] => Registrador4bits:reg_r2_in.D[2]
+WriteData[2] => Registrador4bits:reg_r3_in.D[2]
+WriteData[3] => Registrador4bits:reg_r1_in.D[3]
+WriteData[3] => Registrador4bits:reg_r2_in.D[3]
+WriteData[3] => Registrador4bits:reg_r3_in.D[3]
+RegWrite => WriteAux[1].IN1
+RegWrite => WriteAux[2].IN1
+RegWrite => WriteAux[3].IN1
+RegRead => ReadAux[1].IN1
+RegRead => ReadAux[2].IN1
+RegRead => ReadAux[3].IN1
+RegData[0] <= Out_BUSS[0].DB_MAX_OUTPUT_PORT_TYPE
+RegData[1] <= Out_BUSS[1].DB_MAX_OUTPUT_PORT_TYPE
+RegData[2] <= Out_BUSS[2].DB_MAX_OUTPUT_PORT_TYPE
+RegData[3] <= Out_BUSS[3].DB_MAX_OUTPUT_PORT_TYPE
+DispR1[6] <= Display:disp0.DHEX[0]
+DispR1[5] <= Display:disp0.DHEX[1]
+DispR1[4] <= Display:disp0.DHEX[2]
+DispR1[3] <= Display:disp0.DHEX[3]
+DispR1[2] <= Display:disp0.DHEX[4]
+DispR1[1] <= Display:disp0.DHEX[5]
+DispR1[0] <= Display:disp0.DHEX[6]
+DispR2[6] <= Display:disp1.DHEX[0]
+DispR2[5] <= Display:disp1.DHEX[1]
+DispR2[4] <= Display:disp1.DHEX[2]
+DispR2[3] <= Display:disp1.DHEX[3]
+DispR2[2] <= Display:disp1.DHEX[4]
+DispR2[1] <= Display:disp1.DHEX[5]
+DispR2[0] <= Display:disp1.DHEX[6]
+DispR3[6] <= Display:disp2.DHEX[0]
+DispR3[5] <= Display:disp2.DHEX[1]
+DispR3[4] <= Display:disp2.DHEX[2]
+DispR3[3] <= Display:disp2.DHEX[3]
+DispR3[2] <= Display:disp2.DHEX[4]
+DispR3[1] <= Display:disp2.DHEX[5]
+DispR3[0] <= Display:disp2.DHEX[6]
+
+
+|main|RegisterBank:RB_instance|RegDecoder:decode_rd
+RegWord[0] => Mux0.IN5
+RegWord[0] => Mux1.IN5
+RegWord[0] => Mux2.IN5
+RegWord[1] => Mux0.IN4
+RegWord[1] => Mux1.IN4
+RegWord[1] => Mux2.IN4
+RegSelect[3] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+RegSelect[2] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+RegSelect[1] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|RegisterBank:RB_instance|RegDecoder:decode_rs
+RegWord[0] => Mux0.IN5
+RegWord[0] => Mux1.IN5
+RegWord[0] => Mux2.IN5
+RegWord[1] => Mux0.IN4
+RegWord[1] => Mux1.IN4
+RegWord[1] => Mux2.IN4
+RegSelect[3] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+RegSelect[2] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+RegSelect[1] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|RegisterBank:RB_instance|buffer_tri:reg_out1
+entrada[0] => saida[0].DATAIN
+entrada[1] => saida[1].DATAIN
+entrada[2] => saida[2].DATAIN
+entrada[3] => saida[3].DATAIN
+saida[0] <= saida[0].DB_MAX_OUTPUT_PORT_TYPE
+saida[1] <= saida[1].DB_MAX_OUTPUT_PORT_TYPE
+saida[2] <= saida[2].DB_MAX_OUTPUT_PORT_TYPE
+saida[3] <= saida[3].DB_MAX_OUTPUT_PORT_TYPE
+gate => saida[0].OE
+gate => saida[1].OE
+gate => saida[2].OE
+gate => saida[3].OE
+
+
+|main|RegisterBank:RB_instance|buffer_tri:reg_out2
+entrada[0] => saida[0].DATAIN
+entrada[1] => saida[1].DATAIN
+entrada[2] => saida[2].DATAIN
+entrada[3] => saida[3].DATAIN
+saida[0] <= saida[0].DB_MAX_OUTPUT_PORT_TYPE
+saida[1] <= saida[1].DB_MAX_OUTPUT_PORT_TYPE
+saida[2] <= saida[2].DB_MAX_OUTPUT_PORT_TYPE
+saida[3] <= saida[3].DB_MAX_OUTPUT_PORT_TYPE
+gate => saida[0].OE
+gate => saida[1].OE
+gate => saida[2].OE
+gate => saida[3].OE
+
+
+|main|RegisterBank:RB_instance|buffer_tri:reg_out3
+entrada[0] => saida[0].DATAIN
+entrada[1] => saida[1].DATAIN
+entrada[2] => saida[2].DATAIN
+entrada[3] => saida[3].DATAIN
+saida[0] <= saida[0].DB_MAX_OUTPUT_PORT_TYPE
+saida[1] <= saida[1].DB_MAX_OUTPUT_PORT_TYPE
+saida[2] <= saida[2].DB_MAX_OUTPUT_PORT_TYPE
+saida[3] <= saida[3].DB_MAX_OUTPUT_PORT_TYPE
+gate => saida[0].OE
+gate => saida[1].OE
+gate => saida[2].OE
+gate => saida[3].OE
+
+
+|main|RegisterBank:RB_instance|Registrador4bits:reg_r1_in
+D[0] => Q[0]~reg0.DATAIN
+D[1] => Q[1]~reg0.DATAIN
+D[2] => Q[2]~reg0.DATAIN
+D[3] => Q[3]~reg0.DATAIN
+CLOCK_50 => Q[0]~reg0.CLK
+CLOCK_50 => Q[1]~reg0.CLK
+CLOCK_50 => Q[2]~reg0.CLK
+CLOCK_50 => Q[3]~reg0.CLK
+reset => Q[0]~reg0.ACLR
+reset => Q[1]~reg0.ACLR
+reset => Q[2]~reg0.ACLR
+reset => Q[3]~reg0.ACLR
+en => Q[0]~reg0.ENA
+en => Q[1]~reg0.ENA
+en => Q[2]~reg0.ENA
+en => Q[3]~reg0.ENA
+Q[0] <= Q[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= Q[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= Q[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= Q[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|RegisterBank:RB_instance|Registrador4bits:reg_r2_in
+D[0] => Q[0]~reg0.DATAIN
+D[1] => Q[1]~reg0.DATAIN
+D[2] => Q[2]~reg0.DATAIN
+D[3] => Q[3]~reg0.DATAIN
+CLOCK_50 => Q[0]~reg0.CLK
+CLOCK_50 => Q[1]~reg0.CLK
+CLOCK_50 => Q[2]~reg0.CLK
+CLOCK_50 => Q[3]~reg0.CLK
+reset => Q[0]~reg0.ACLR
+reset => Q[1]~reg0.ACLR
+reset => Q[2]~reg0.ACLR
+reset => Q[3]~reg0.ACLR
+en => Q[0]~reg0.ENA
+en => Q[1]~reg0.ENA
+en => Q[2]~reg0.ENA
+en => Q[3]~reg0.ENA
+Q[0] <= Q[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= Q[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= Q[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= Q[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|RegisterBank:RB_instance|Registrador4bits:reg_r3_in
+D[0] => Q[0]~reg0.DATAIN
+D[1] => Q[1]~reg0.DATAIN
+D[2] => Q[2]~reg0.DATAIN
+D[3] => Q[3]~reg0.DATAIN
+CLOCK_50 => Q[0]~reg0.CLK
+CLOCK_50 => Q[1]~reg0.CLK
+CLOCK_50 => Q[2]~reg0.CLK
+CLOCK_50 => Q[3]~reg0.CLK
+reset => Q[0]~reg0.ACLR
+reset => Q[1]~reg0.ACLR
+reset => Q[2]~reg0.ACLR
+reset => Q[3]~reg0.ACLR
+en => Q[0]~reg0.ENA
+en => Q[1]~reg0.ENA
+en => Q[2]~reg0.ENA
+en => Q[3]~reg0.ENA
+Q[0] <= Q[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= Q[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= Q[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= Q[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|RegisterBank:RB_instance|Display:disp0
+DData[0] => Mux0.IN19
+DData[0] => Mux1.IN19
+DData[0] => Mux2.IN19
+DData[0] => Mux3.IN19
+DData[0] => Mux4.IN19
+DData[0] => Mux5.IN19
+DData[0] => Mux6.IN19
+DData[1] => Mux0.IN18
+DData[1] => Mux1.IN18
+DData[1] => Mux2.IN18
+DData[1] => Mux3.IN18
+DData[1] => Mux4.IN18
+DData[1] => Mux5.IN18
+DData[1] => Mux6.IN18
+DData[2] => Mux0.IN17
+DData[2] => Mux1.IN17
+DData[2] => Mux2.IN17
+DData[2] => Mux3.IN17
+DData[2] => Mux4.IN17
+DData[2] => Mux5.IN17
+DData[2] => Mux6.IN17
+DData[3] => Mux0.IN16
+DData[3] => Mux1.IN16
+DData[3] => Mux2.IN16
+DData[3] => Mux3.IN16
+DData[3] => Mux4.IN16
+DData[3] => Mux5.IN16
+DData[3] => Mux6.IN16
+DHEX[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|RegisterBank:RB_instance|Display:disp1
+DData[0] => Mux0.IN19
+DData[0] => Mux1.IN19
+DData[0] => Mux2.IN19
+DData[0] => Mux3.IN19
+DData[0] => Mux4.IN19
+DData[0] => Mux5.IN19
+DData[0] => Mux6.IN19
+DData[1] => Mux0.IN18
+DData[1] => Mux1.IN18
+DData[1] => Mux2.IN18
+DData[1] => Mux3.IN18
+DData[1] => Mux4.IN18
+DData[1] => Mux5.IN18
+DData[1] => Mux6.IN18
+DData[2] => Mux0.IN17
+DData[2] => Mux1.IN17
+DData[2] => Mux2.IN17
+DData[2] => Mux3.IN17
+DData[2] => Mux4.IN17
+DData[2] => Mux5.IN17
+DData[2] => Mux6.IN17
+DData[3] => Mux0.IN16
+DData[3] => Mux1.IN16
+DData[3] => Mux2.IN16
+DData[3] => Mux3.IN16
+DData[3] => Mux4.IN16
+DData[3] => Mux5.IN16
+DData[3] => Mux6.IN16
+DHEX[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|RegisterBank:RB_instance|Display:disp2
+DData[0] => Mux0.IN19
+DData[0] => Mux1.IN19
+DData[0] => Mux2.IN19
+DData[0] => Mux3.IN19
+DData[0] => Mux4.IN19
+DData[0] => Mux5.IN19
+DData[0] => Mux6.IN19
+DData[1] => Mux0.IN18
+DData[1] => Mux1.IN18
+DData[1] => Mux2.IN18
+DData[1] => Mux3.IN18
+DData[1] => Mux4.IN18
+DData[1] => Mux5.IN18
+DData[1] => Mux6.IN18
+DData[2] => Mux0.IN17
+DData[2] => Mux1.IN17
+DData[2] => Mux2.IN17
+DData[2] => Mux3.IN17
+DData[2] => Mux4.IN17
+DData[2] => Mux5.IN17
+DData[2] => Mux6.IN17
+DData[3] => Mux0.IN16
+DData[3] => Mux1.IN16
+DData[3] => Mux2.IN16
+DData[3] => Mux3.IN16
+DData[3] => Mux4.IN16
+DData[3] => Mux5.IN16
+DData[3] => Mux6.IN16
+DHEX[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ControlUnit:UC_instancia
+opcode[0] => Equal0.IN3
+opcode[0] => Equal1.IN2
+opcode[0] => Equal2.IN3
+opcode[0] => Equal3.IN3
+opcode[0] => Equal4.IN3
+opcode[1] => Equal0.IN2
+opcode[1] => Equal1.IN1
+opcode[1] => Equal2.IN1
+opcode[1] => Equal3.IN2
+opcode[1] => Equal4.IN2
+opcode[2] => Equal0.IN1
+opcode[2] => Equal1.IN0
+opcode[2] => Equal2.IN0
+opcode[2] => Equal3.IN1
+opcode[2] => Equal4.IN1
+opcode[3] => Equal0.IN0
+opcode[3] => Equal1.IN3
+opcode[3] => Equal2.IN2
+opcode[3] => Equal3.IN0
+opcode[3] => Equal4.IN0
+reset => InExecution~reg0.ACLR
+reset => RegWrite~reg0.ACLR
+reset => RegRead~reg0.ACLR
+reset => Done~reg0.ACLR
+reset => Extern~reg0.ACLR
+reset => G_out~reg0.ACLR
+reset => G_in~reg0.ACLR
+reset => A_in~reg0.ACLR
+reset => state~10.DATAIN
+reset => B_in~reg0.ENA
+En => InExecution.OUTPUTSELECT
+En => state.OUTPUTSELECT
+En => state.OUTPUTSELECT
+En => state.OUTPUTSELECT
+En => state.OUTPUTSELECT
+En => state.OUTPUTSELECT
+En => state.OUTPUTSELECT
+En => state.OUTPUTSELECT
+CLOCK_50 => B_in~reg0.CLK
+CLOCK_50 => InExecution~reg0.CLK
+CLOCK_50 => RegWrite~reg0.CLK
+CLOCK_50 => RegRead~reg0.CLK
+CLOCK_50 => Done~reg0.CLK
+CLOCK_50 => Extern~reg0.CLK
+CLOCK_50 => G_out~reg0.CLK
+CLOCK_50 => G_in~reg0.CLK
+CLOCK_50 => A_in~reg0.CLK
+CLOCK_50 => state~8.DATAIN
+RegRead <= RegRead~reg0.DB_MAX_OUTPUT_PORT_TYPE
+RegWrite <= RegWrite~reg0.DB_MAX_OUTPUT_PORT_TYPE
+A_in <= A_in~reg0.DB_MAX_OUTPUT_PORT_TYPE
+B_in <= B_in~reg0.DB_MAX_OUTPUT_PORT_TYPE
+G_in <= G_in~reg0.DB_MAX_OUTPUT_PORT_TYPE
+G_out <= G_out~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Extern <= Extern~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Done <= Done~reg0.DB_MAX_OUTPUT_PORT_TYPE
+InExecution <= InExecution~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia
+A[0] => and_component:f1.x[0]
+A[0] => or_component:f2.x[0]
+A[0] => not_component:f3.x[0]
+A[0] => somador_component:f4.x[0]
+A[0] => comparador_component:f5.x[0]
+A[0] => multiplicador_component:f6.x[0]
+A[1] => and_component:f1.x[1]
+A[1] => or_component:f2.x[1]
+A[1] => not_component:f3.x[1]
+A[1] => somador_component:f4.x[1]
+A[1] => comparador_component:f5.x[1]
+A[1] => multiplicador_component:f6.x[1]
+A[2] => and_component:f1.x[2]
+A[2] => or_component:f2.x[2]
+A[2] => not_component:f3.x[2]
+A[2] => somador_component:f4.x[2]
+A[2] => comparador_component:f5.x[2]
+A[3] => and_component:f1.x[3]
+A[3] => or_component:f2.x[3]
+A[3] => not_component:f3.x[3]
+A[3] => somador_component:f4.x[3]
+A[3] => comparador_component:f5.x[3]
+B[0] => Mux3.IN1
+B[0] => Mux3.IN2
+B[0] => Mux3.IN3
+B[0] => Mux3.IN4
+B[0] => Mux3.IN5
+B[0] => Mux3.IN6
+B[0] => Mux3.IN7
+B[0] => Mux3.IN8
+B[0] => Mux3.IN9
+B[0] => Mux3.IN10
+B[0] => Mux3.IN11
+B[0] => Mux3.IN12
+B[0] => Mux3.IN13
+B[0] => Mux3.IN14
+B[0] => Mux3.IN15
+B[0] => and_component:f1.y[0]
+B[0] => or_component:f2.y[0]
+B[0] => comparador_component:f5.y[0]
+B[0] => multiplicador_component:f6.y[0]
+B[1] => Mux2.IN1
+B[1] => Mux2.IN2
+B[1] => Mux2.IN3
+B[1] => Mux2.IN4
+B[1] => Mux2.IN5
+B[1] => Mux2.IN6
+B[1] => Mux2.IN7
+B[1] => Mux2.IN8
+B[1] => Mux2.IN9
+B[1] => Mux2.IN10
+B[1] => Mux2.IN11
+B[1] => Mux2.IN12
+B[1] => Mux2.IN13
+B[1] => Mux2.IN14
+B[1] => Mux2.IN15
+B[1] => and_component:f1.y[1]
+B[1] => or_component:f2.y[1]
+B[1] => comparador_component:f5.y[1]
+B[1] => multiplicador_component:f6.y[1]
+B[2] => Mux1.IN1
+B[2] => Mux1.IN2
+B[2] => Mux1.IN3
+B[2] => Mux1.IN4
+B[2] => Mux1.IN5
+B[2] => Mux1.IN6
+B[2] => Mux1.IN7
+B[2] => Mux1.IN8
+B[2] => Mux1.IN9
+B[2] => Mux1.IN10
+B[2] => Mux1.IN11
+B[2] => Mux1.IN12
+B[2] => Mux1.IN13
+B[2] => Mux1.IN14
+B[2] => Mux1.IN15
+B[2] => and_component:f1.y[2]
+B[2] => or_component:f2.y[2]
+B[2] => comparador_component:f5.y[2]
+B[3] => Mux0.IN1
+B[3] => Mux0.IN2
+B[3] => Mux0.IN3
+B[3] => Mux0.IN4
+B[3] => Mux0.IN5
+B[3] => Mux0.IN6
+B[3] => Mux0.IN7
+B[3] => Mux0.IN8
+B[3] => Mux0.IN9
+B[3] => Mux0.IN10
+B[3] => Mux0.IN11
+B[3] => Mux0.IN12
+B[3] => Mux0.IN13
+B[3] => Mux0.IN14
+B[3] => Mux0.IN15
+B[3] => and_component:f1.y[3]
+B[3] => or_component:f2.y[3]
+B[3] => comparador_component:f5.y[3]
+opcode[0] => Mux0.IN19
+opcode[0] => Mux1.IN19
+opcode[0] => Mux2.IN19
+opcode[0] => Mux3.IN19
+opcode[0] => Mux4.IN19
+opcode[0] => Mux5.IN13
+opcode[0] => Mux6.IN13
+opcode[0] => Mux7.IN13
+opcode[0] => Mux8.IN13
+opcode[0] => Mux9.IN18
+opcode[0] => Mux10.IN18
+opcode[0] => Mux11.IN18
+opcode[1] => Mux0.IN18
+opcode[1] => Mux1.IN18
+opcode[1] => Mux2.IN18
+opcode[1] => Mux3.IN18
+opcode[1] => Mux4.IN18
+opcode[1] => Mux5.IN12
+opcode[1] => Mux6.IN12
+opcode[1] => Mux7.IN12
+opcode[1] => Mux8.IN12
+opcode[1] => Mux9.IN17
+opcode[1] => Mux10.IN17
+opcode[1] => Mux11.IN17
+opcode[1] => Mux12.IN9
+opcode[1] => Mux13.IN9
+opcode[2] => Mux0.IN17
+opcode[2] => Mux1.IN17
+opcode[2] => Mux2.IN17
+opcode[2] => Mux3.IN17
+opcode[2] => Mux4.IN17
+opcode[2] => Mux5.IN11
+opcode[2] => Mux6.IN11
+opcode[2] => Mux7.IN11
+opcode[2] => Mux8.IN11
+opcode[2] => Mux9.IN16
+opcode[2] => Mux10.IN16
+opcode[2] => Mux11.IN16
+opcode[2] => Mux12.IN8
+opcode[2] => Mux13.IN8
+opcode[3] => Mux0.IN16
+opcode[3] => Mux1.IN16
+opcode[3] => Mux2.IN16
+opcode[3] => Mux3.IN16
+opcode[3] => Mux4.IN16
+opcode[3] => Mux5.IN10
+opcode[3] => Mux6.IN10
+opcode[3] => Mux7.IN10
+opcode[3] => Mux8.IN10
+opcode[3] => Mux9.IN15
+opcode[3] => Mux10.IN15
+opcode[3] => Mux11.IN15
+opcode[3] => Mux12.IN7
+opcode[3] => Mux13.IN7
+result[0] <= Mux8.DB_MAX_OUTPUT_PORT_TYPE
+result[1] <= Mux7.DB_MAX_OUTPUT_PORT_TYPE
+result[2] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+result[3] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+cout <= Mux12.DB_MAX_OUTPUT_PORT_TYPE
+zero <= Equal0.DB_MAX_OUTPUT_PORT_TYPE
+overflow <= Mux13.DB_MAX_OUTPUT_PORT_TYPE
+equ <= Mux9.DB_MAX_OUTPUT_PORT_TYPE
+lst <= Mux11.DB_MAX_OUTPUT_PORT_TYPE
+grt <= Mux10.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|and_component:f1
+x[0] => s.IN0
+x[1] => s.IN0
+x[2] => s.IN0
+x[3] => s.IN0
+y[0] => s.IN1
+y[1] => s.IN1
+y[2] => s.IN1
+y[3] => s.IN1
+s[0] <= s.DB_MAX_OUTPUT_PORT_TYPE
+s[1] <= s.DB_MAX_OUTPUT_PORT_TYPE
+s[2] <= s.DB_MAX_OUTPUT_PORT_TYPE
+s[3] <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|or_component:f2
+x[0] => s.IN0
+x[1] => s.IN0
+x[2] => s.IN0
+x[3] => s.IN0
+y[0] => s.IN1
+y[1] => s.IN1
+y[2] => s.IN1
+y[3] => s.IN1
+s[0] <= s.DB_MAX_OUTPUT_PORT_TYPE
+s[1] <= s.DB_MAX_OUTPUT_PORT_TYPE
+s[2] <= s.DB_MAX_OUTPUT_PORT_TYPE
+s[3] <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|not_component:f3
+x[0] => s[0].DATAIN
+x[1] => s[1].DATAIN
+x[2] => s[2].DATAIN
+x[3] => s[3].DATAIN
+s[0] <= x[0].DB_MAX_OUTPUT_PORT_TYPE
+s[1] <= x[1].DB_MAX_OUTPUT_PORT_TYPE
+s[2] <= x[2].DB_MAX_OUTPUT_PORT_TYPE
+s[3] <= x[3].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4
+cin => n[3].IN0
+cin => n[2].IN0
+cin => n[1].IN0
+cin => n[0].IN0
+cin => full_adder:stage0.a
+x[0] => full_adder:stage0.b
+x[1] => full_adder:stage1.b
+x[2] => full_adder:stage2.b
+x[3] => full_adder:stage3.b
+y[0] => n[0].IN1
+y[1] => n[1].IN1
+y[2] => n[2].IN1
+y[3] => n[3].IN1
+s[0] <= full_adder:stage0.soma
+s[1] <= full_adder:stage1.soma
+s[2] <= full_adder:stage2.soma
+s[3] <= full_adder:stage3.soma
+cout <= full_adder:stage3.cout
+overflow <= overflow.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage0
+a => half_adder:soma_1.x
+b => half_adder:soma_1.y
+cin => half_adder:soma2.y
+soma <= half_adder:soma2.sum
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage0|half_adder:soma_1
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage0|half_adder:soma2
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage1
+a => half_adder:soma_1.x
+b => half_adder:soma_1.y
+cin => half_adder:soma2.y
+soma <= half_adder:soma2.sum
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage1|half_adder:soma_1
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage1|half_adder:soma2
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage2
+a => half_adder:soma_1.x
+b => half_adder:soma_1.y
+cin => half_adder:soma2.y
+soma <= half_adder:soma2.sum
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage2|half_adder:soma_1
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage2|half_adder:soma2
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage3
+a => half_adder:soma_1.x
+b => half_adder:soma_1.y
+cin => half_adder:soma2.y
+soma <= half_adder:soma2.sum
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage3|half_adder:soma_1
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|somador_component:f4|full_adder:stage3|half_adder:soma2
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|comparador_component:f5
+x[0] => aux1[0].IN0
+x[1] => aux1[1].IN0
+x[1] => aux2.IN1
+x[1] => aux2.IN1
+x[2] => aux1[2].IN0
+x[2] => aux2.IN1
+x[3] => aux1[3].IN0
+x[3] => aux2[0].IN0
+y[0] => aux1[0].IN1
+y[1] => aux1[1].IN1
+y[1] => aux2[2].IN1
+y[1] => aux2[3].IN1
+y[2] => aux1[2].IN1
+y[2] => aux2[1].IN1
+y[3] => aux1[3].IN1
+y[3] => aux2[0].IN1
+lst <= lst.DB_MAX_OUTPUT_PORT_TYPE
+grt <= grt.DB_MAX_OUTPUT_PORT_TYPE
+equ <= equ.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|multiplicador_component:f6
+x[0] => aux.IN0
+x[0] => aux[1].IN0
+x[1] => aux[2].IN0
+x[1] => aux[3].IN0
+y[0] => aux.IN1
+y[0] => aux[2].IN1
+y[1] => aux[1].IN1
+y[1] => aux[3].IN1
+s[0] <= aux.DB_MAX_OUTPUT_PORT_TYPE
+s[1] <= full_adder:stage0.soma
+s[2] <= full_adder:stage1.soma
+s[3] <= full_adder:stage1.cout
+
+
+|main|ULA:ULA_instancia|multiplicador_component:f6|full_adder:stage0
+a => half_adder:soma_1.x
+b => half_adder:soma_1.y
+cin => half_adder:soma2.y
+soma <= half_adder:soma2.sum
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|multiplicador_component:f6|full_adder:stage0|half_adder:soma_1
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|multiplicador_component:f6|full_adder:stage0|half_adder:soma2
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|multiplicador_component:f6|full_adder:stage1
+a => half_adder:soma_1.x
+b => half_adder:soma_1.y
+cin => half_adder:soma2.y
+soma <= half_adder:soma2.sum
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|multiplicador_component:f6|full_adder:stage1|half_adder:soma_1
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ULA:ULA_instancia|multiplicador_component:f6|full_adder:stage1|half_adder:soma2
+x => sum.IN0
+x => carry.IN0
+x => sum.IN0
+y => sum.IN1
+y => carry.IN1
+y => sum.IN1
+sum <= sum.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|buffer_tri:reg_outg
+entrada[0] => saida[0].DATAIN
+entrada[1] => saida[1].DATAIN
+entrada[2] => saida[2].DATAIN
+entrada[3] => saida[3].DATAIN
+saida[0] <= saida[0].DB_MAX_OUTPUT_PORT_TYPE
+saida[1] <= saida[1].DB_MAX_OUTPUT_PORT_TYPE
+saida[2] <= saida[2].DB_MAX_OUTPUT_PORT_TYPE
+saida[3] <= saida[3].DB_MAX_OUTPUT_PORT_TYPE
+gate => saida[0].OE
+gate => saida[1].OE
+gate => saida[2].OE
+gate => saida[3].OE
+
+
+|main|buffer_tri:out_data
+entrada[0] => saida[0].DATAIN
+entrada[1] => saida[1].DATAIN
+entrada[2] => saida[2].DATAIN
+entrada[3] => saida[3].DATAIN
+saida[0] <= saida[0].DB_MAX_OUTPUT_PORT_TYPE
+saida[1] <= saida[1].DB_MAX_OUTPUT_PORT_TYPE
+saida[2] <= saida[2].DB_MAX_OUTPUT_PORT_TYPE
+saida[3] <= saida[3].DB_MAX_OUTPUT_PORT_TYPE
+gate => saida[0].OE
+gate => saida[1].OE
+gate => saida[2].OE
+gate => saida[3].OE
+
+
+|main|Registrador4bits:reg_b_in
+D[0] => Q[0]~reg0.DATAIN
+D[1] => Q[1]~reg0.DATAIN
+D[2] => Q[2]~reg0.DATAIN
+D[3] => Q[3]~reg0.DATAIN
+CLOCK_50 => Q[0]~reg0.CLK
+CLOCK_50 => Q[1]~reg0.CLK
+CLOCK_50 => Q[2]~reg0.CLK
+CLOCK_50 => Q[3]~reg0.CLK
+reset => Q[0]~reg0.ACLR
+reset => Q[1]~reg0.ACLR
+reset => Q[2]~reg0.ACLR
+reset => Q[3]~reg0.ACLR
+en => Q[0]~reg0.ENA
+en => Q[1]~reg0.ENA
+en => Q[2]~reg0.ENA
+en => Q[3]~reg0.ENA
+Q[0] <= Q[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= Q[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= Q[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= Q[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Registrador4bits:reg_a_in
+D[0] => Q[0]~reg0.DATAIN
+D[1] => Q[1]~reg0.DATAIN
+D[2] => Q[2]~reg0.DATAIN
+D[3] => Q[3]~reg0.DATAIN
+CLOCK_50 => Q[0]~reg0.CLK
+CLOCK_50 => Q[1]~reg0.CLK
+CLOCK_50 => Q[2]~reg0.CLK
+CLOCK_50 => Q[3]~reg0.CLK
+reset => Q[0]~reg0.ACLR
+reset => Q[1]~reg0.ACLR
+reset => Q[2]~reg0.ACLR
+reset => Q[3]~reg0.ACLR
+en => Q[0]~reg0.ENA
+en => Q[1]~reg0.ENA
+en => Q[2]~reg0.ENA
+en => Q[3]~reg0.ENA
+Q[0] <= Q[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= Q[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= Q[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= Q[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Registrador4bits:reg_g_in
+D[0] => Q[0]~reg0.DATAIN
+D[1] => Q[1]~reg0.DATAIN
+D[2] => Q[2]~reg0.DATAIN
+D[3] => Q[3]~reg0.DATAIN
+CLOCK_50 => Q[0]~reg0.CLK
+CLOCK_50 => Q[1]~reg0.CLK
+CLOCK_50 => Q[2]~reg0.CLK
+CLOCK_50 => Q[3]~reg0.CLK
+reset => Q[0]~reg0.ACLR
+reset => Q[1]~reg0.ACLR
+reset => Q[2]~reg0.ACLR
+reset => Q[3]~reg0.ACLR
+en => Q[0]~reg0.ENA
+en => Q[1]~reg0.ENA
+en => Q[2]~reg0.ENA
+en => Q[3]~reg0.ENA
+Q[0] <= Q[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= Q[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= Q[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= Q[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Display:disp3
+DData[0] => Mux0.IN19
+DData[0] => Mux1.IN19
+DData[0] => Mux2.IN19
+DData[0] => Mux3.IN19
+DData[0] => Mux4.IN19
+DData[0] => Mux5.IN19
+DData[0] => Mux6.IN19
+DData[1] => Mux0.IN18
+DData[1] => Mux1.IN18
+DData[1] => Mux2.IN18
+DData[1] => Mux3.IN18
+DData[1] => Mux4.IN18
+DData[1] => Mux5.IN18
+DData[1] => Mux6.IN18
+DData[2] => Mux0.IN17
+DData[2] => Mux1.IN17
+DData[2] => Mux2.IN17
+DData[2] => Mux3.IN17
+DData[2] => Mux4.IN17
+DData[2] => Mux5.IN17
+DData[2] => Mux6.IN17
+DData[3] => Mux0.IN16
+DData[3] => Mux1.IN16
+DData[3] => Mux2.IN16
+DData[3] => Mux3.IN16
+DData[3] => Mux4.IN16
+DData[3] => Mux5.IN16
+DData[3] => Mux6.IN16
+DHEX[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Display:disp4
+DData[0] => Mux0.IN19
+DData[0] => Mux1.IN19
+DData[0] => Mux2.IN19
+DData[0] => Mux3.IN19
+DData[0] => Mux4.IN19
+DData[0] => Mux5.IN19
+DData[0] => Mux6.IN19
+DData[1] => Mux0.IN18
+DData[1] => Mux1.IN18
+DData[1] => Mux2.IN18
+DData[1] => Mux3.IN18
+DData[1] => Mux4.IN18
+DData[1] => Mux5.IN18
+DData[1] => Mux6.IN18
+DData[2] => Mux0.IN17
+DData[2] => Mux1.IN17
+DData[2] => Mux2.IN17
+DData[2] => Mux3.IN17
+DData[2] => Mux4.IN17
+DData[2] => Mux5.IN17
+DData[2] => Mux6.IN17
+DData[3] => Mux0.IN16
+DData[3] => Mux1.IN16
+DData[3] => Mux2.IN16
+DData[3] => Mux3.IN16
+DData[3] => Mux4.IN16
+DData[3] => Mux5.IN16
+DData[3] => Mux6.IN16
+DHEX[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Display:disp5
+DData[0] => Mux0.IN19
+DData[0] => Mux1.IN19
+DData[0] => Mux2.IN19
+DData[0] => Mux3.IN19
+DData[0] => Mux4.IN19
+DData[0] => Mux5.IN19
+DData[0] => Mux6.IN19
+DData[1] => Mux0.IN18
+DData[1] => Mux1.IN18
+DData[1] => Mux2.IN18
+DData[1] => Mux3.IN18
+DData[1] => Mux4.IN18
+DData[1] => Mux5.IN18
+DData[1] => Mux6.IN18
+DData[2] => Mux0.IN17
+DData[2] => Mux1.IN17
+DData[2] => Mux2.IN17
+DData[2] => Mux3.IN17
+DData[2] => Mux4.IN17
+DData[2] => Mux5.IN17
+DData[2] => Mux6.IN17
+DData[3] => Mux0.IN16
+DData[3] => Mux1.IN16
+DData[3] => Mux2.IN16
+DData[3] => Mux3.IN16
+DData[3] => Mux4.IN16
+DData[3] => Mux5.IN16
+DData[3] => Mux6.IN16
+DHEX[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Display:disp6
+DData[0] => Mux0.IN19
+DData[0] => Mux1.IN19
+DData[0] => Mux2.IN19
+DData[0] => Mux3.IN19
+DData[0] => Mux4.IN19
+DData[0] => Mux5.IN19
+DData[0] => Mux6.IN19
+DData[1] => Mux0.IN18
+DData[1] => Mux1.IN18
+DData[1] => Mux2.IN18
+DData[1] => Mux3.IN18
+DData[1] => Mux4.IN18
+DData[1] => Mux5.IN18
+DData[1] => Mux6.IN18
+DData[2] => Mux0.IN17
+DData[2] => Mux1.IN17
+DData[2] => Mux2.IN17
+DData[2] => Mux3.IN17
+DData[2] => Mux4.IN17
+DData[2] => Mux5.IN17
+DData[2] => Mux6.IN17
+DData[3] => Mux0.IN16
+DData[3] => Mux1.IN16
+DData[3] => Mux2.IN16
+DData[3] => Mux3.IN16
+DData[3] => Mux4.IN16
+DData[3] => Mux5.IN16
+DData[3] => Mux6.IN16
+DHEX[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Display:disp7
+DData[0] => Mux0.IN19
+DData[0] => Mux1.IN19
+DData[0] => Mux2.IN19
+DData[0] => Mux3.IN19
+DData[0] => Mux4.IN19
+DData[0] => Mux5.IN19
+DData[0] => Mux6.IN19
+DData[1] => Mux0.IN18
+DData[1] => Mux1.IN18
+DData[1] => Mux2.IN18
+DData[1] => Mux3.IN18
+DData[1] => Mux4.IN18
+DData[1] => Mux5.IN18
+DData[1] => Mux6.IN18
+DData[2] => Mux0.IN17
+DData[2] => Mux1.IN17
+DData[2] => Mux2.IN17
+DData[2] => Mux3.IN17
+DData[2] => Mux4.IN17
+DData[2] => Mux5.IN17
+DData[2] => Mux6.IN17
+DData[3] => Mux0.IN16
+DData[3] => Mux1.IN16
+DData[3] => Mux2.IN16
+DData[3] => Mux3.IN16
+DData[3] => Mux4.IN16
+DData[3] => Mux5.IN16
+DData[3] => Mux6.IN16
+DHEX[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+DHEX[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+

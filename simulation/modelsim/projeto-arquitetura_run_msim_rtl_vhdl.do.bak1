@@ -1,0 +1,19 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vcom -93 -work work {C:/Temp/23012104/or_component.vhd}
+vcom -93 -work work {C:/Temp/23012104/not_component.vhd}
+vcom -93 -work work {C:/Temp/23012104/lab_8_package.vhd}
+vcom -93 -work work {C:/Temp/23012104/half_adder-1.vhd}
+vcom -93 -work work {C:/Temp/23012104/full_adder-1.vhd}
+vcom -93 -work work {C:/Temp/23012104/and_component.vhd}
+vcom -93 -work work {C:/Temp/23012104/upper_component.vhd}
+vcom -93 -work work {C:/Temp/23012104/ULA.vhd}
+vcom -93 -work work {C:/Temp/23012104/somador_component.vhd}
+vcom -93 -work work {C:/Temp/23012104/equal_component.vhd}
+vcom -93 -work work {C:/Temp/23012104/below_component.vhd}
+

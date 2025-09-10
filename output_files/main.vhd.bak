@@ -1,0 +1,23 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+USE work.ula_package.all;
+
+ENTITY main IS
+PORT(
+    KEY      : in std_logic_vector(3 downto 0) := (others => '0');
+    SW       : in std_logic_vector(17 downto 0) := (others => '0');
+    LEDR     : out std_logic_vector(17 downto 0);
+    HEX0     : out std_logic_vector(6 downto 0);
+    HEX2     : out std_logic_vector(6 downto 0);
+    HEX4     : out std_logic_vector(6 downto 0);
+	HEX6     : out std_logic_vector(6 downto 0);
+	CLOCK_50 : instd_logic;
+);
+END main;
+
+ARCHITECTURE logica OF main IS
+
+BEGIN
+
+	
+END logica;

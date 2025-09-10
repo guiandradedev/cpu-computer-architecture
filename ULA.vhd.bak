@@ -1,0 +1,39 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+USE work.lab_8_package.all;
+
+ENTITY ULA IS
+PORT(
+	op   : STD_LOGIC_VECTOR(2 DOWNTO 0);
+	x, y : STD_LOGIC_VECTOR(3 DOWNTO 0);
+	s    : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
+	cout1: OUT STD_LOGIC;
+	cout2: OUT STD_LOGIC
+);
+END ULA;
+
+ARCHITECTURE logic OF ULA IS
+SIGNAL op_and, op_or, op_not, op_sum, op_sub, op_equal, op_upper, op_below : STD_LOGIC_VECTOR(3 DOWNTO 0);
+BEGIN
+	f1: and_component PORT MAP(x,y,op_and);
+	f2: or_component PORT MAP(x,y,op_or);
+	f3: not_component PORT MAP(x,op_not);
+	f4: somador_component PORT MAP('0',x,y,op_sum,cout1);
+	f5: somador_component PORT MAP('1',x,y,op_sub,cout2);
+	f6: equal_component PORT MAP(x,y,op_equal);
+	f7: upper_component PORT MAP(x,y,op_upper);
+	f8: below_component PORT MAP(x,y,op_below);
+
+	
+	WITH op SELECT 
+		s <= op_and WHEN "000",
+			  op_or WHEN "001",
+			  op_not WHEN "010",
+			  op_sum WHEN "011",
+			  op_sub WHEN "100",
+			  op_equal WHEN "101",
+			  op_upper WHEN "110",
+			  op_below WHEN "111",
+			  "11111111" WHEN OTHERS;
+	
+END logic;

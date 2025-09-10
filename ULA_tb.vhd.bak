@@ -1,0 +1,31 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.std_logic_unsigned.all;
+USE work.Processador_package.all;
+
+entity processador_tb is
+end processador_tb;
+
+architecture testbench of processador_tb is
+	-- Define os sinais que serão enviados pro port map
+    signal KEY   : std_logic_vector(3 downto 0) := (others => '0');
+    signal SW    : std_logic_vector(17 downto 0) := (others => '0');
+    signal LEDR  : std_logic_vector(17 downto 0);
+    signal HEX0  : std_logic_vector(6 downto 0);
+    signal HEX1  : std_logic_vector(6 downto 0);
+    signal HEX2  : std_logic_vector(6 downto 0);
+	 signal CLOCK_50: std_logic;
+
+begin
+	-- Inicializa o processador
+    uut: Processador
+        port map (
+            KEY => KEY,
+            SW => SW,
+--            LEDR => LEDR,
+--            HEX0 => HEX0,
+--            HEX1 => HEX1,
+--            HEX2 => HEX2,
+--				CLOCK_50 => CLOCK_50
+        );
+end architecture testbench;

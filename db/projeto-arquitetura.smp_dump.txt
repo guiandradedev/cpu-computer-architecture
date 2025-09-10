@@ -1,0 +1,10 @@
+
+State Machine - |main|ControlUnit:UC_instancia|state
+Name state.RESULT_SWAP state.SWAP state.RESULT state.DECODE_OP2 state.DECODE_OP1 state.LOAD state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 
+state.LOAD 0 0 0 0 0 1 1 
+state.DECODE_OP1 0 0 0 0 1 0 1 
+state.DECODE_OP2 0 0 0 1 0 0 1 
+state.RESULT 0 0 1 0 0 0 1 
+state.SWAP 0 1 0 0 0 0 1 
+state.RESULT_SWAP 1 0 0 0 0 0 1 

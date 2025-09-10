@@ -1,0 +1,199 @@
+# Reading pref.tcl
+# do projeto-arquitetura_run_msim_rtl_vhdl.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vcom -2008 -work work {C:/Temp/23012104/or_component.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:36 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/or_component.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity or_component
+# -- Compiling architecture logica of or_component
+# End time: 16:34:37 on Aug 05,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/not_component.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:37 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/not_component.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity not_component
+# -- Compiling architecture logica of not_component
+# End time: 16:34:37 on Aug 05,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/half_adder-1.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:37 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/half_adder-1.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity half_adder
+# -- Compiling architecture sum of half_adder
+# End time: 16:34:37 on Aug 05,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/full_adder-1.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:37 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/full_adder-1.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity full_adder
+# -- Compiling architecture logica of full_adder
+# End time: 16:34:37 on Aug 05,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/and_component.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:38 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/and_component.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity and_component
+# -- Compiling architecture logica of and_component
+# End time: 16:34:38 on Aug 05,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/display.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:38 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/display.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity Display
+# -- Compiling architecture logica of Display
+# End time: 16:34:38 on Aug 05,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/ula_package.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:38 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/ula_package.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_SIGNED
+# -- Compiling package ula_package
+# End time: 16:34:38 on Aug 05,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/upper_component.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:38 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/upper_component.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_SIGNED
+# -- Loading package ula_package
+# -- Compiling entity upper_component
+# -- Compiling architecture logica of upper_component
+# End time: 16:34:39 on Aug 05,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/ULA.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:39 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/ULA.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_SIGNED
+# -- Loading package ula_package
+# -- Compiling entity ULA
+# -- Compiling architecture logic of ULA
+# End time: 16:34:39 on Aug 05,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/somador_component.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:39 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/somador_component.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_SIGNED
+# -- Loading package ula_package
+# -- Compiling entity somador_component
+# -- Compiling architecture logica of somador_component
+# End time: 16:34:39 on Aug 05,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/equal_component.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:39 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/equal_component.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_SIGNED
+# -- Loading package ula_package
+# -- Compiling entity equal_component
+# -- Compiling architecture logica of equal_component
+# End time: 16:34:39 on Aug 05,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -2008 -work work {C:/Temp/23012104/below_component.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:39 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/below_component.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_SIGNED
+# -- Loading package ula_package
+# -- Compiling entity below_component
+# -- Compiling architecture logica of below_component
+# End time: 16:34:40 on Aug 05,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vcom -2008 -work work {C:/Temp/23012104/ULA_tb.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:34:40 on Aug 05,2025
+# vcom -reportprogress 300 -2008 -work work C:/Temp/23012104/ULA_tb.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package STD_LOGIC_SIGNED
+# -- Loading package ula_package
+# -- Compiling entity ULA_tb
+# -- Compiling architecture testbench of ULA_tb
+# End time: 16:34:40 on Aug 05,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneive -L rtl_work -L work -voptargs="+acc"  ULA_tb
+# vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneive -L rtl_work -L work -voptargs=""+acc"" ULA_tb 
+# Start time: 16:34:40 on Aug 05,2025
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading ieee.std_logic_signed(body)
+# Loading work.ula_package
+# Loading work.ula_tb(testbench)
+# Loading work.ula(logic)
+# Loading work.and_component(logica)
+# Loading work.or_component(logica)
+# Loading work.not_component(logica)
+# Loading work.somador_component(logica)
+# Loading work.full_adder(logica)
+# Loading work.half_adder(sum)
+# Loading work.equal_component(logica)
+# Loading work.upper_component(logica)
+# Loading work.below_component(logica)
+# Loading work.display(logica)

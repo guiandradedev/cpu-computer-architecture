@@ -1,0 +1,565 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Temp/23012104/simulation/modelsim
+Eand_component
+Z1 w1754419196
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 4
+R0
+Z4 8C:/Temp/23012104/and_component.vhd
+Z5 FC:/Temp/23012104/and_component.vhd
+l0
+L4 1
+VNmFna5cKnRPO6cXTQ9?Pz3
+!s100 GBV8<[dz0eVWINKcX@>?^0
+Z6 OV;C;2020.1;71
+33
+Z7 !s110 1754422478
+!i10b 1
+Z8 !s108 1754422478.000000
+Z9 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/and_component.vhd|
+Z10 !s107 C:/Temp/23012104/and_component.vhd|
+!i113 1
+Z11 o-2008 -work work
+Z12 tExplicit 1 CvgOpt 0
+Alogica
+R2
+R3
+DEx4 work 13 and_component 0 22 NmFna5cKnRPO6cXTQ9?Pz3
+!i122 4
+l13
+Z13 L11 7
+Vf`QLEN;^6i2nL?EKi12aQ2
+!s100 aOQgLgb]LlG?NMEJFlVXK0
+R6
+33
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Ebelow_component
+Z14 w1754422244
+Z15 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+Z16 DPx4 ieee 16 std_logic_signed 0 22 C<aanc0R`<LWPSe[JYRP^3
+Z17 DPx4 work 11 ula_package 0 22 Z5:?df5VX<CMDH9<UT^mm1
+R2
+R3
+!i122 11
+R0
+Z18 8C:/Temp/23012104/below_component.vhd
+Z19 FC:/Temp/23012104/below_component.vhd
+l0
+L5 1
+V1hRVB1T_A]170bTY921A93
+!s100 Gkb2gB>9YROcadoZJaQh10
+R6
+33
+Z20 !s110 1754422480
+!i10b 1
+Z21 !s108 1754422479.000000
+Z22 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/below_component.vhd|
+Z23 !s107 C:/Temp/23012104/below_component.vhd|
+!i113 1
+R11
+R12
+Alogica
+R15
+R16
+R17
+R2
+R3
+DEx4 work 15 below_component 0 22 1hRVB1T_A]170bTY921A93
+!i122 11
+l13
+Z24 L12 6
+VEa^=eN;aY6fK9[S5HPQRg3
+!s100 Z]<A7HAgDR?BTJTCFCNl70
+R6
+33
+R20
+!i10b 1
+R21
+R22
+R23
+!i113 1
+R11
+R12
+Edisplay
+Z25 w1754420576
+R2
+R3
+!i122 5
+R0
+Z26 8C:/Temp/23012104/display.vhd
+Z27 FC:/Temp/23012104/display.vhd
+l0
+L4 1
+V[F4@l;OTMLIKzKNl6C_F`3
+!s100 TzFoKZ=D7X=DJI]@FX<Hk1
+R6
+33
+R7
+!i10b 1
+R8
+Z28 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/display.vhd|
+Z29 !s107 C:/Temp/23012104/display.vhd|
+!i113 1
+R11
+R12
+Alogica
+R2
+R3
+DEx4 work 7 display 0 22 [F4@l;OTMLIKzKNl6C_F`3
+!i122 5
+l12
+L11 24
+V@ZSe07T_io@6b[Ai`W<ei1
+!s100 e^[YRcoVOO5fCk:Q[^aVR3
+R6
+33
+R7
+!i10b 1
+R8
+R28
+R29
+!i113 1
+R11
+R12
+Eequal_component
+Z30 w1754422242
+R15
+R16
+R17
+R2
+R3
+!i122 10
+R0
+Z31 8C:/Temp/23012104/equal_component.vhd
+Z32 FC:/Temp/23012104/equal_component.vhd
+l0
+L5 1
+V48VM8mjZ>4PCDe[D2;1H]3
+!s100 KDm:b`aO?[9@29>5:UEn21
+R6
+33
+Z33 !s110 1754422479
+!i10b 1
+R21
+Z34 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/equal_component.vhd|
+Z35 !s107 C:/Temp/23012104/equal_component.vhd|
+!i113 1
+R11
+R12
+Alogica
+R15
+R16
+R17
+R2
+R3
+DEx4 work 15 equal_component 0 22 48VM8mjZ>4PCDe[D2;1H]3
+!i122 10
+l13
+R24
+VhS<6N_]ZmWz`<QL:BZPnL3
+!s100 2MOzGD6N0:432MNd34g9m2
+R6
+33
+R33
+!i10b 1
+R21
+R34
+R35
+!i113 1
+R11
+R12
+Efull_adder
+Z36 w1754417939
+R2
+R3
+!i122 3
+R0
+Z37 8C:/Temp/23012104/full_adder-1.vhd
+Z38 FC:/Temp/23012104/full_adder-1.vhd
+l0
+L4 1
+VjnNEN<7P;K[[K1cW<H?jS1
+!s100 XcUjzE3zcV;G0CZjX>Tae3
+R6
+33
+Z39 !s110 1754422477
+!i10b 1
+Z40 !s108 1754422477.000000
+Z41 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/full_adder-1.vhd|
+Z42 !s107 C:/Temp/23012104/full_adder-1.vhd|
+!i113 1
+R11
+R12
+Alogica
+R2
+R3
+DEx4 work 10 full_adder 0 22 jnNEN<7P;K[[K1cW<H?jS1
+!i122 3
+l22
+L11 17
+VnOEUXda1TZE<2[JlJzeTc0
+!s100 F:_SdbVnJ02624h>n^<H33
+R6
+33
+R39
+!i10b 1
+R40
+R41
+R42
+!i113 1
+R11
+R12
+Ehalf_adder
+R36
+R2
+R3
+!i122 2
+R0
+Z43 8C:/Temp/23012104/half_adder-1.vhd
+Z44 FC:/Temp/23012104/half_adder-1.vhd
+l0
+L4 1
+V:]]]K@PL^FIPEHS[4GbYL3
+!s100 X7LndidDLPnh]776eL7=51
+R6
+33
+R39
+!i10b 1
+R40
+Z45 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/half_adder-1.vhd|
+Z46 !s107 C:/Temp/23012104/half_adder-1.vhd|
+!i113 1
+R11
+R12
+Asum
+R2
+R3
+DEx4 work 10 half_adder 0 22 :]]]K@PL^FIPEHS[4GbYL3
+!i122 2
+l12
+L11 5
+V^2kDHaElE12M48h<zih4O3
+!s100 T9=:SX7?alnX5O;??aHE70
+R6
+33
+R39
+!i10b 1
+R40
+R45
+R46
+!i113 1
+R11
+R12
+Enot_component
+Z47 w1754418180
+R2
+R3
+!i122 1
+R0
+Z48 8C:/Temp/23012104/not_component.vhd
+Z49 FC:/Temp/23012104/not_component.vhd
+l0
+L4 1
+V7G?Ecl3c@:3ag8:<]^mm81
+!s100 DR8L>FY2lfCfDz<FH6VnI3
+R6
+33
+R39
+!i10b 1
+R40
+Z50 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/not_component.vhd|
+Z51 !s107 C:/Temp/23012104/not_component.vhd|
+!i113 1
+R11
+R12
+Alogica
+R2
+R3
+DEx4 work 13 not_component 0 22 7G?Ecl3c@:3ag8:<]^mm81
+!i122 1
+l13
+R13
+VKKUccR2k6RP6ENf1Z`51S2
+!s100 [h^Aa0NYnQNIgjCg@DC?U2
+R6
+33
+R39
+!i10b 1
+R40
+R50
+R51
+!i113 1
+R11
+R12
+Eor_component
+R47
+R2
+R3
+!i122 0
+R0
+Z52 8C:/Temp/23012104/or_component.vhd
+Z53 FC:/Temp/23012104/or_component.vhd
+l0
+L4 1
+VaUDIY=VCO0fVhFzVE^JQV2
+!s100 IC7Yab[nn3@KTzf3W]D6J1
+R6
+33
+R39
+!i10b 1
+Z54 !s108 1754422476.000000
+Z55 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/or_component.vhd|
+Z56 !s107 C:/Temp/23012104/or_component.vhd|
+!i113 1
+R11
+R12
+Alogica
+R2
+R3
+DEx4 work 12 or_component 0 22 aUDIY=VCO0fVhFzVE^JQV2
+!i122 0
+l13
+R13
+V48ONJaCMFc]BVWPCf7Jng0
+!s100 ==9>BYMd]GO07BGnMacPd3
+R6
+33
+R39
+!i10b 1
+R54
+R55
+R56
+!i113 1
+R11
+R12
+Esomador_component
+Z57 w1754422234
+R15
+R16
+R17
+R2
+R3
+!i122 9
+R0
+Z58 8C:/Temp/23012104/somador_component.vhd
+Z59 FC:/Temp/23012104/somador_component.vhd
+l0
+L5 1
+VCMgT[2KHed<cS^T?E50b20
+!s100 Q=O^5XDG_m0M2XD0Oz[DJ3
+R6
+33
+R33
+!i10b 1
+R21
+Z60 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/somador_component.vhd|
+Z61 !s107 C:/Temp/23012104/somador_component.vhd|
+!i113 1
+R11
+R12
+Alogica
+R15
+R16
+R17
+R2
+R3
+DEx4 work 17 somador_component 0 22 CMgT[2KHed<cS^T?E50b20
+!i122 9
+l17
+L14 17
+VXQ=NH[7RZX6bO<OJLecHY3
+!s100 ?_hjZB5W`bF3zUO4Jdi4U1
+R6
+33
+R33
+!i10b 1
+R21
+R60
+R61
+!i113 1
+R11
+R12
+Eula
+Z62 w1754422226
+R15
+R16
+R17
+R2
+R3
+!i122 8
+R0
+Z63 8C:/Temp/23012104/ULA.vhd
+Z64 FC:/Temp/23012104/ULA.vhd
+l0
+L5 1
+VkoD7o@3zS:EBYM8;b0nT73
+!s100 UWg>zSXhNeAo58@U6f1[01
+R6
+33
+R33
+!i10b 1
+R21
+Z65 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/ULA.vhd|
+Z66 !s107 C:/Temp/23012104/ULA.vhd|
+!i113 1
+R11
+R12
+Alogic
+R15
+R16
+R17
+R2
+R3
+DEx4 work 3 ula 0 22 koD7o@3zS:EBYM8;b0nT73
+!i122 8
+l27
+L21 34
+V3zoZ32N85Bco9z1G=]Q?]2
+!s100 =CS8^a;7MK:m6Y7dB1T381
+R6
+33
+R33
+!i10b 1
+R21
+R65
+R66
+!i113 1
+R11
+R12
+Pula_package
+R15
+R16
+R2
+R3
+!i122 6
+w1754422453
+R0
+8C:/Temp/23012104/ula_package.vhd
+FC:/Temp/23012104/ula_package.vhd
+l0
+L5 1
+VZ5:?df5VX<CMDH9<UT^mm1
+!s100 ^8z1GDIGKmZJ;a7]__hB11
+R6
+33
+R7
+!i10b 1
+R8
+!s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/ula_package.vhd|
+!s107 C:/Temp/23012104/ula_package.vhd|
+!i113 1
+R11
+R12
+Eula_tb
+Z67 w1754422332
+R16
+R17
+R15
+Z68 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+R2
+R3
+!i122 12
+R0
+Z69 8C:/Temp/23012104/ULA_tb.vhd
+Z70 FC:/Temp/23012104/ULA_tb.vhd
+l0
+L6 1
+V1oegJjzFO]SfzXh[H5h=32
+!s100 4SDROT34ie?@M>g>=zegc3
+R6
+33
+R20
+!i10b 1
+Z71 !s108 1754422480.000000
+Z72 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/ULA_tb.vhd|
+!s107 C:/Temp/23012104/ULA_tb.vhd|
+!i113 1
+R11
+R12
+Atestbench
+R16
+R17
+R15
+R68
+R2
+R3
+DEx4 work 6 ula_tb 0 22 1oegJjzFO]SfzXh[H5h=32
+!i122 12
+l19
+L9 23
+VGEX1_SYLReQB`6V_4RS381
+!s100 ^o]Q<kePbh2Czg;44dPJf2
+R6
+33
+R20
+!i10b 1
+R71
+R72
+Z73 !s107 C:/Temp/23012104/ULA_tb.vhd|
+!i113 1
+R11
+R12
+Eupper_component
+Z74 w1754422228
+R15
+R16
+R17
+R2
+R3
+!i122 7
+R0
+Z75 8C:/Temp/23012104/upper_component.vhd
+Z76 FC:/Temp/23012104/upper_component.vhd
+l0
+L5 1
+VV;Y5dZfzKVaJ6c^dz>kJh0
+!s100 CW255XaH?5f=5=cJSPo5;0
+R6
+33
+R33
+!i10b 1
+R8
+Z77 !s90 -reportprogress|300|-2008|-work|work|C:/Temp/23012104/upper_component.vhd|
+Z78 !s107 C:/Temp/23012104/upper_component.vhd|
+!i113 1
+R11
+R12
+Alogica
+R15
+R16
+R17
+R2
+R3
+DEx4 work 15 upper_component 0 22 V;Y5dZfzKVaJ6c^dz>kJh0
+!i122 7
+l13
+R24
+V7NVZMmjfBdOdY_eN:fkKa2
+!s100 =oKKV]=Xfk`^2`0id<FAf2
+R6
+33
+R33
+!i10b 1
+R8
+R77
+R78
+!i113 1
+R11
+R12

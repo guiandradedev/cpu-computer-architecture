@@ -1,0 +1,29 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+USE work.ula_package.all;
+
+ENTITY RegisterBank IS
+	PORT(
+		RegSrc, RegDest   : IN STD_LOGIC_VECTOR(1 DOWNTO 0);
+		WriteData         : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
+		RegWrite, RegRead : IN STD_LOGIC;
+		RegData           : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
+		
+	);
+END RegisterBank;
+
+ARCHITECTURE logica OF RegisterBank IS
+SIGNAL R_IN, R_OUT      : STD_LOGIC_VECTOR(1 TO 3);
+SIGNAL Reg1, Reg2, Reg3 : STD_LOGIC_VECTOR(3 DOWNTO 0);
+BEGIN
+
+		reg_out1: buffer_tri PORT MAP (Reg1  , BUSS, R1_out);
+		reg_out2: buffer_tri PORT MAP (Reg2  , BUSS, R2_out);
+		reg_out3: buffer_tri PORT MAP (Reg3  , BUSS, R3_out);
+
+		-- Inicialização dos registradores com os dados do barramento
+		reg_r1_in: Registrador4bits PORT MAP(BUSS, CLOCK_50, reset, R1_in, R1);
+		reg_r2_in: Registrador4bits PORT MAP(BUSS, CLOCK_50, reset, R2_in, R2);
+		reg_r3_in: Registrador4bits PORT MAP(BUSS, CLOCK_50, reset, R3_in, R3);
+
+END logica;
