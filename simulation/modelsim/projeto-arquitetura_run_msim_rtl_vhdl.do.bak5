@@ -1,0 +1,26 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/half_adder-1.vhd}
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/full_adder-1.vhd}
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/ula_package.vhd}
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/and_component.vhd}
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/or_component.vhd}
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/not_component.vhd}
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/ULA.vhd}
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/somador_component.vhd}
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/comparador_component.vhd}
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/multiplicador_component.vhd}
+
+vcom -2008 -work work {C:/Users/23012104/Desktop/Projeto Arquitetura antes/Projeto Arquitetura/Processor_table.vhd}
+
+vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneive -L rtl_work -L work -voptargs="+acc"  Processor_table
+
+add wave *
+view structure
+view signals
+run -all

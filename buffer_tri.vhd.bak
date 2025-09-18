@@ -1,0 +1,14 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+
+ENTITY buffer_tri IS
+	PORT(
+		entrada, saida: IN STD_LOGIC_VECTOR(3 DOWNTO 0);
+		gate     : IN STD_LOGIC;
+	);
+END buffer_tri;
+
+ARCHITECTURE logica OF buffer_tri IS
+BEGIN
+	saida <= entrada when gate = '1' else (others => 'Z');
+END logica;
